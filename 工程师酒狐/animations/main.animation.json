@@ -4214,7 +4214,6 @@
 			}
 		},
 		"idle": {
-			"blend_weight": "!v.winefox_combat_idle_blocked",
 			"loop": true,
 			"animation_length": 30,
 			"bones": {
@@ -5121,7 +5120,6 @@
 			}
 		},
 		"new_idle_empty": {
-			"blend_weight": "!v.winefox_combat_idle_blocked",
 			"loop": true,
 			"bones": {
 				"gebo1": {
@@ -5136,7 +5134,6 @@
 			}
 		},
 		"new_idle_1": {
-			"blend_weight": "!v.winefox_combat_idle_blocked",
 			"loop": true,
 			"animation_length": 6,
 			"bones": {
@@ -5174,7 +5171,6 @@
 			}
 		},
 		"new_idle_2": {
-			"blend_weight": "!v.winefox_combat_idle_blocked",
 			"animation_length": 5,
 			"bones": {
 				"UpperBody": {
@@ -5545,7 +5541,6 @@
 			}
 		},
 		"new_idle_3": {
-			"blend_weight": "!v.winefox_combat_idle_blocked",
 			"loop": "hold_on_last_frame",
 			"animation_length": 6.5,
 			"bones": {
@@ -6728,7 +6723,6 @@
 			}
 		},
 		"new_idle_4": {
-			"blend_weight": "!v.winefox_combat_idle_blocked",
 			"animation_length": 10,
 			"bones": {
 				"UpBody": {
