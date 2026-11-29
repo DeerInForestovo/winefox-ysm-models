@@ -1,0 +1,6 @@
+// Better Combat can briefly clear its animation name between chained attacks.
+t.attack = ctrl.bcombat_attack_animation;
+(t.attack != '' && t.attack != '""') ? {
+    v.winefox_idle_resume_at = query.life_time + 0.12;
+};
+v.winefox_combat_idle_blocked = query.life_time < v.winefox_idle_resume_at;
